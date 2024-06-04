@@ -1,1 +1,1 @@
-Welcome to the M5P1_MuProkaron wiki!
+Welcome to the RMP wiki!
